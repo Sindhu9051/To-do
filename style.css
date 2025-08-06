@@ -1,0 +1,78 @@
+body {
+  font-family: Arial, sans-serif;
+  background-image: url('back.jpg');
+  background-size: auto;
+  background-position: center;
+  display: flex;
+  justify-content: center;
+  padding: 40px;
+}
+
+.todo-container {
+    box-shadow: inset 2px 5px 10px rgba(255, 251, 251, 0.05),
+    inset -2px -5px 10px rgba(255,255,255,1),
+    15px 15px 10px rgba(0,0,0,0.05),
+    15px 10px 15px rgba(0,0,0,0.25);
+    -webkit-backdrop-filter: blur(10px) brightness(90%);
+    backdrop-filter: blur(10px) brightness(90%);
+    padding: 20px 30px;
+    border-radius: 20px;
+    width: 100%;
+    max-width: 400px;
+}
+
+h1 {
+  text-align: center;
+  color: #ffffff;
+}
+
+.input-section {
+  display: flex;
+  gap: 2px;
+  margin-bottom: 20px;
+  border: 0px;
+}
+
+#task-input {
+  flex: 1;
+  padding: 8px;
+  border-radius: 10px 0px 0px 10px;
+  border: 0px;
+}
+
+#add-btn {
+  padding: 8px 12px;
+  cursor: pointer;
+  border-radius: 0px 10px 10px 0px;
+  border: 0px;
+  background-color: #684caf;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  background: #eee;
+  padding: 10px;
+  margin-bottom: 8px;
+  border-radius: 4px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+li.completed {
+  text-decoration: line-through;
+  background-color: #d3ffd3;
+}
+
+button.remove-btn {
+  background: red;
+  color: white;
+  border: none;
+  padding: 5px 8px;
+  border-radius: 4px;
+  cursor: pointer;
+}
